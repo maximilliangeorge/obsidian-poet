@@ -1,0 +1,9 @@
+{
+  "id": "obsidian-poet",
+  "name": "Poet",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Poetry toolkit: metric analysis (scansion), rhymes, and word/phrase lookup in the right sidebar.",
+  "author": "Maximillian George",
+  "isDesktopOnly": false
+}

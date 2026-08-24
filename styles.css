@@ -1,0 +1,260 @@
+.poet-view {
+  padding: 0 8px 12px;
+  overflow-y: auto;
+  user-select: none;
+}
+
+.poet-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 8px 0;
+  position: sticky;
+  top: 0;
+  background: var(--background-secondary);
+  z-index: 1;
+}
+
+.poet-tab {
+  flex: 1;
+  padding: 4px 6px;
+  font-size: var(--font-ui-small);
+  border-radius: var(--radius-s);
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.poet-tab.is-active {
+  background: var(--background-modifier-active-hover);
+  color: var(--text-normal);
+  font-weight: 600;
+}
+
+.poet-empty {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+  padding: 16px 4px;
+}
+
+.poet-summary {
+  font-size: var(--font-ui-small);
+  padding: 4px 2px 10px;
+  color: var(--text-normal);
+}
+
+.poet-summary-label {
+  color: var(--text-muted);
+}
+
+.poet-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 5px 2px;
+  border-radius: var(--radius-s);
+  flex-wrap: wrap;
+}
+
+.poet-line-deviating {
+  background: var(--background-modifier-hover);
+}
+
+.poet-syl-count {
+  flex: 0 0 1.6em;
+  text-align: right;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+  padding-top: 1.2em; /* aligns with the word row, below the marks row */
+}
+
+.poet-scan {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 0.45em;
+  row-gap: 6px;
+  flex: 1;
+  min-width: 0;
+}
+
+.poet-word {
+  display: flex;
+  align-items: flex-end;
+}
+
+.poet-word-clickable {
+  cursor: pointer;
+  border-radius: var(--radius-s);
+}
+
+.poet-word-clickable:hover {
+  background: var(--background-modifier-hover);
+}
+
+.poet-word-clickable .poet-syl-text {
+  text-decoration: underline dotted var(--text-faint);
+  text-underline-offset: 3px;
+}
+
+.poet-word-uncertain .poet-syl-text {
+  color: var(--text-muted);
+  font-style: italic;
+}
+
+.poet-syl {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.poet-mark {
+  font-size: var(--font-ui-smaller);
+  line-height: 1.1;
+  color: var(--text-accent);
+  font-weight: 600;
+}
+
+.poet-mark-flexible {
+  color: var(--text-faint);
+  font-weight: 400;
+}
+
+.poet-mark-mismatch {
+  color: var(--text-warning, var(--color-orange));
+}
+
+.poet-syl-text {
+  font-size: var(--font-ui-small);
+  line-height: 1.3;
+}
+
+.poet-foot-sep {
+  width: 1px;
+  align-self: stretch;
+  margin: 0 0.18em;
+  background: var(--background-modifier-border);
+}
+
+.poet-line-detail {
+  flex-basis: 100%;
+  padding-left: calc(1.6em + 8px);
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+}
+
+.poet-note {
+  margin-top: 10px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  padding: 0 2px;
+}
+
+.poet-note-hint {
+  color: var(--text-faint);
+}
+
+/* ---------- lookup panels ---------- */
+
+.poet-search {
+  display: flex;
+  gap: 6px;
+  padding: 2px 2px 8px;
+  align-items: center;
+}
+
+.poet-search-input {
+  flex: 1;
+  min-width: 0;
+  font-size: var(--font-ui-small);
+}
+
+.poet-search-clear {
+  flex: 0 0 auto;
+  padding: 2px 8px;
+  font-size: var(--font-ui-smaller);
+  color: var(--text-muted);
+  background: transparent;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+.poet-hidden {
+  display: none;
+}
+
+.poet-lookup-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 2px 2px 6px;
+}
+
+.poet-lookup-word {
+  font-weight: 600;
+  font-size: var(--font-ui-medium);
+}
+
+.poet-stress-badge {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-accent);
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+.poet-section-title {
+  font-size: var(--font-ui-smaller);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  padding: 12px 2px 4px;
+}
+
+.poet-syl-group {
+  padding: 2px 0;
+}
+
+.poet-syl-group-label {
+  font-size: var(--font-ui-smaller);
+  color: var(--text-faint);
+  padding: 4px 2px 2px;
+}
+
+.poet-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 2px;
+}
+
+.poet-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  padding: 1px 7px;
+  border-radius: var(--radius-s);
+  background: var(--background-modifier-hover);
+  font-size: var(--font-ui-small);
+  cursor: pointer;
+}
+
+.poet-chip:hover {
+  background: var(--background-modifier-active-hover);
+  color: var(--text-accent);
+}
+
+.poet-defs {
+  margin: 4px 0 0;
+  padding-left: 1.4em;
+  font-size: var(--font-ui-small);
+  user-select: text;
+}
+
+.poet-defs li {
+  padding: 2px 0;
+}
+
+.poet-pos {
+  color: var(--text-muted);
+  font-style: italic;
+}
