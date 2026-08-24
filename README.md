@@ -3,6 +3,8 @@
 An Obsidian plugin for writing poetry. Adds a right-sidebar panel with four
 tabs: Meter, Rhymes, Word, and Phrase.
 
+![The Meter tab analyzing Shakespeare's Sonnet 18](screenshot.png)
+
 The Meter tab shows scansion for the stanza around the cursor: syllable counts,
 stress marks, detected meter (e.g. "iambic pentameter"), and named
 substitutions. It works offline using a bundled, compacted CMU Pronouncing
